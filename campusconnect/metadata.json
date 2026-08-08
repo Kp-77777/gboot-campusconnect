@@ -1,6 +1,0 @@
-{
-  "name": "CampusConnect",
-  "description": "A vibrant academic and social campus network for students to discover events, join clubs, share community posts, and connect with peers.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
